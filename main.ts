@@ -17,4 +17,5 @@ const LINE =
 
 const outDir = process.env.OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
+// The entry is the single fixed line above; write it out exactly as-is.
 writeFileSync(join(outDir, "entry.txt"), LINE, "utf8");
